@@ -1,20 +1,5 @@
 # 草方块 Wiki
-<i><p id="hitokoto">:D 获取中...</p>
-<script src="https://cdn.jsdelivr.net/npm/bluebird@3/js/browser/bluebird.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/whatwg-fetch@2.0.3/fetch.min.js"></script>
-<script>
-  fetch('https://v1.hitokoto.cn')
-    .then(function (res){
-      return res.json();
-    })
-    .then(function (data) {
-      var hitokoto = document.getElementById('hitokoto');
-      hitokoto.innerText = data.hitokoto; 
-    })
-    .catch(function (err) {
-      console.error(err);
-    })
-</script></i>
+
 
 ## 总序
 Hello there.I'm Grassblock.
@@ -29,9 +14,7 @@ _本文档也能够在gitbook上找到，[戳这儿](https://iamgrassbolck.gitbo
 [Email](mailto:grass_block@obagg.com)
 [Telegram](https://t.me/gblock_cn)
 
-**目录**
 
-[TOC]
 
 ## SSR相关
 **本页主题主要针对Android版本**
